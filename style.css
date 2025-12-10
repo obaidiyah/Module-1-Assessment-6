@@ -1,0 +1,123 @@
+.gallery img{
+        width: 20%;
+ }
+
+p {
+    color: #161718;
+}
+
+h2, h4, h5 {
+  color: #191a1b;
+}
+
+h2 , h4 , h5 {
+  font-size: 30px;
+}
+
+#menu{
+    width 100%;
+    height 40px;
+    background-color: black;
+    padding-top:12px;
+}
+
+#menu a{
+    color: #ffffff;
+    font-family:  Helvetica, sans-serif;
+    font-size: 18px;
+    text-decoration: none;
+    font-weight: 800;
+
+    padding-left : 20px;
+    padding-right: 20px;
+}
+
+#menu a:hover{
+       color: #787f8d;
+}
+
+
+.buy-button {
+    background-color: #4CAF50; 
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s ease; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+}
+
+.buy-button:hover {
+    background-color: #45a049; 
+}
+
+.buy-button:active {
+    background-color: #3e8e41; 
+    transform: translateY(1px); 
+}
+
+.container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 1px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    width: 10%;
+    max-width: 10px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #555;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: calc(100% - 20px); 
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+    box-sizing: border-box; 
+}
+
+textarea {
+    resize: vertical; 
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 10%;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+
+
+
+
+
+
